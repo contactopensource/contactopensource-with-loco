@@ -1,3 +1,4 @@
+use axum::debug_handler;
 use crate::{
     mailers::auth::AuthMailer,
     models::{
